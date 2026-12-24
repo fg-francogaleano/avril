@@ -20,7 +20,7 @@ export default function App() {
                 <GiftSection />
                 <Footer />
             </main>
-            <RsvpButton />
+            {/* <RsvpButton /> */}
             <Toaster
                 position="top-center"
                 toastOptions={{
