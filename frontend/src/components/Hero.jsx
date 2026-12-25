@@ -10,9 +10,7 @@ export default function Hero() {
       data-testid="hero-section"
       className="relative flex min-h-[100svh] items-center justify-center"
     >
-      {/* Contenedor común: la foto, la capa y el texto comparten este espacio */}
       <div className="relative flex min-h-[100svh] w-full flex-col justify-end overflow-hidden sm:aspect-[2/3] sm:min-h-0 sm:w-[420px] lg:w-[480px]">
-        {/* 1 y 2. Foto + capa oscura. La máscara desvanece ambas en el borde inferior */}
         <div
           className="absolute inset-0 [mask-image:linear-gradient(to_bottom,black_75%,transparent)] [-webkit-mask-image:linear-gradient(to_bottom,black_75%,transparent)]"
         >
@@ -31,7 +29,6 @@ export default function Hero() {
           />
         </div>
 
-        {/* 3. Texto: "relative" lo deja por encima de la foto y la capa */}
         <div className="relative flex flex-col items-center gap-2 px-6 pb-5 text-center sm:pb-10">
           <motion.span
             initial={reduce ? false : { opacity: 0, y: 14 }}
@@ -57,7 +54,7 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.5 }}
             data-testid="hero-date-pill"
-            className="my-3 flex items-center gap-2.5 border-y px-1 py-2.5 text-sm tracking-widest text-white"
+            className="my-3 flex items-center gap-2.5 border-y border-skyglow/30 px-1 py-2.5 text-sm tracking-widest text-white"
           >
             {EVENT.dateLabel}
           </motion.div>
@@ -66,7 +63,7 @@ export default function Hero() {
             initial={reduce ? false : { opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.65 }}
-            className="max-w-md px-10 text-base font-light italic leading-relaxed text-white/90"
+            className="max-w-md px-12 text-base font-light italic leading-relaxed text-white/90"
           >
             Este día es especial y no sería lo mismo sin vos.
           </motion.p>

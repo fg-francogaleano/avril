@@ -20,7 +20,7 @@ function Unit({ value, label, testId }) {
     return (
         <div
             data-testid={testId}
-            className="flex flex-col items-center justify-center rounded-2xl p-3 border border-sky-200 sm:py-7"
+            className="flex flex-col items-center justify-center rounded-2xl p-3 border border-skyglow/30 sm:py-7"
         >
             <span className="font-serif text-4xl font-medium tabular-nums text-white sm:text-5xl lg:text-6xl">
                 {pad(value)}
