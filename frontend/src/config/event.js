@@ -13,8 +13,10 @@ export const EVENT = {
     venuePlace: "Palacio Bellavista",
     address: "Chaco 520, Gral. Rodriguez",
     mapsQuery: "Quinta el Faro, calle Chaco 520, Gral. Rodriguez.",
-    alias: "AVRIL.16",
-    bank: "Mercado Pago",
+    alias: "MIS16.AVRIL",
+    cbu: "4530000800017885409512",
+    dni: "36.262.231",
+    bank: "Naranja X",
     description:
         "Te espero para celebrar mis 16 años. Una dia especial, desde las 12:00 hs en la Quinta el Faro, calle Chaco 520, Gral. Rodriguez.",
     heroImage:

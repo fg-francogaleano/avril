@@ -50,7 +50,7 @@ export default function GiftSection() {
       data-testid="gift-section"
       className="relative px-6 py-20 sm:py-24"
     >
-      <SectionHeader eyebrow="Regalos" title="Tu presencia es mi regalo" />
+      <SectionHeader eyebrow="Regalos" title="Un aporte especial para su próxima etapa" />
 
       <Reveal delay={0.1} className="mx-auto mt-10 max-w-xl">
         <div className="p-8 text-center sm:p-10">
@@ -98,7 +98,7 @@ export default function GiftSection() {
           </h3>
 
           <div className="mt-4 space-y-3 text-sm font-light text-silver">
-            <p>Nombre del titular: {EVENT.fullName}</p>
+            <p>Nombre del titular: Lorena Beatriz Ledesma</p>
             {EVENT.cbu && (
               <div className="flex flex-wrap items-center gap-2">
                 <span>
@@ -130,11 +130,11 @@ export default function GiftSection() {
             <p>{EVENT.bank}</p>
           </div>
 
-          <h3 className="mt-7 font-serif text-2xl text-sky-200">Buzón de regalos</h3>
+          {/* <h3 className="mt-7 font-serif text-2xl text-sky-200">Buzón de regalos</h3>
           <p className="mt-3 text-sm font-light leading-relaxed text-silver">
             Si deseás hacer tu regalo personalmente, el día del evento habrá un
             buzón para dejar obsequios.
-          </p>
+          </p> */}
         </div>
       </dialog>
     </section>
