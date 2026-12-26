@@ -65,18 +65,18 @@ export default function EventInfo() {
                 </a>
             </Reveal>
 
-            <Reveal delay={0.25} className="mx-auto mt-10 flex max-w-md flex-col items-center gap-4">
+            <Reveal delay={0.25} className="mx-auto mt-2 flex w-full flex-col items-center gap-4 text-center">
                 <a
                     href={googleCalendarUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     data-testid="add-calendar-button"
-                    className="inline-flex items-center gap-2.5 rounded-full border border-skyglow/40 px-6 py-3 text-sm font-medium text-sky-200 transition-colors hover:bg-skyglow/10 active:scale-95"
+                    className="font-display text-sm font-semibold uppercase tracking-[0.18em] inline-flex items-center justify-center gap-2.5 rounded-full border border-skyglow/40 px-6 py-3 text-sm font-medium text-sky-200 text-center transition-colors hover:bg-skyglow/10 active:scale-95 w-full max-w-64"
                 >
                     <CalendarPlus className="h-4 w-4" aria-hidden="true" />
                     Agendar fecha
                 </a>
-                <button
+                {/* <button
                     type="button"
                     onClick={downloadIcs}
                     data-testid="ics-download-button"
@@ -84,7 +84,7 @@ export default function EventInfo() {
                 >
                     <Download className="h-3.5 w-3.5" aria-hidden="true" />
                     Apple u Outlook · descargar .ics
-                </button>
+                </button> */}
             </Reveal>
         </section>
     );
