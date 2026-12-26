@@ -12,11 +12,11 @@ export const EVENT = {
     venueName: "Quinta El faro",
     venuePlace: "Palacio Bellavista",
     address: "Chaco 520, Gral. Rodriguez",
-    mapsQuery: "Palacio Bellavista, Av. de las Rosas 1420, Buenos Aires",
+    mapsQuery: "Quinta el Faro, calle Chaco 520, Gral. Rodriguez.",
     alias: "AVRIL.16",
     bank: "Mercado Pago",
     description:
-        "Te espero para celebrar mis 15 años. Una noche mágica bajo las estrellas, desde las 20:30 hs en el Salón Mirador de las Estrellas (Palacio Bellavista), Av. de las Rosas 1420, Buenos Aires.",
+        "Te espero para celebrar mis 16 años. Una dia especial, desde las 12:00 hs en la Quinta el Faro, calle Chaco 520, Gral. Rodriguez.",
     heroImage:
         "https://res.cloudinary.com/dexm7t5ty/image/upload/v1798111578/avril_ehjhui.png",
     mapsUrl:

@@ -44,7 +44,7 @@ export default function Hero() {
             initial={reduce ? false : { opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.35 }}
-            className="font-serif text-6xl font-medium leading-none text-white text-glow sm:text-7xl"
+            className="font-script text-6xl font-medium leading-none text-white text-glow sm:text-7xl"
           >
             {EVENT.name}
           </motion.h1>
