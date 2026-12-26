@@ -50,7 +50,7 @@ export default function GiftSection() {
       data-testid="gift-section"
       className="relative px-6 py-20 sm:py-24"
     >
-      <SectionHeader eyebrow="Regalos" title="Un aporte especial para su próxima etapa" />
+      <SectionHeader eyebrow="Regalos" title="Un aporte especial para mi próxima etapa" />
 
       <Reveal delay={0.1} className="mx-auto mt-10 max-w-xl">
         <div className="p-8 text-center sm:p-10">
