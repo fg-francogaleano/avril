@@ -7,6 +7,7 @@ import EventInfo from "@/components/EventInfo";
 import GiftSection from "@/components/GiftSection";
 import Footer from "@/components/Footer";
 import RsvpButton from "@/components/RsvpButton";
+import PhotoGallery from "./components/PhotoGallery";
 
 export default function App() {
     return (
@@ -17,6 +18,7 @@ export default function App() {
                 <Hero />
                 <Countdown />
                 <EventInfo />
+                <PhotoGallery />
                 <GiftSection />
                 <Footer />
             </main>
