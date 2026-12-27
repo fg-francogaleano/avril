@@ -8,6 +8,7 @@ import GiftSection from "@/components/GiftSection";
 import Footer from "@/components/Footer";
 import RsvpButton from "@/components/RsvpButton";
 import PhotoGallery from "./components/PhotoGallery";
+import DressCode from "./components/DressCode";
 
 export default function App() {
     return (
@@ -18,6 +19,7 @@ export default function App() {
                 <Hero />
                 <Countdown />
                 <EventInfo />
+                <DressCode />
                 <PhotoGallery />
                 <GiftSection />
                 <Footer />
